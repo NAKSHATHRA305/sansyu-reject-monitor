@@ -1,4 +1,4 @@
-export const BASE_URL = "http://localhost:8000";
+export const BASE_URL = "https://sansyu-reject-monitor.vercel.app";
 
 async function get(path) {
   const res = await fetch(`${BASE_URL}${path}`);
